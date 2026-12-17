@@ -1,0 +1,6 @@
+//Ok first I want to build a calculator
+//And with that I'll start by creating a section and styling the body's bg white.
+//Then I'll start adding btns in the calculator's order.
+//And I'll give all the btn's different colors and padding's of 20px each and give them a border radius of 10px each.
+//After that I'll arrange them and I'll also put all the btn's inside the section and give it a bg of black then align items center and the section will also be in the center of the page with a padding of 60px.
+//And also I'll add an input above all the btn's so u can see what u selected.

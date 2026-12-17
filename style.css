@@ -1,0 +1,121 @@
+body{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.calculator {
+    background-color: #F3F9FE;
+    padding: 30px;
+    width: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+.display{
+    width: 100%;
+    height: 50px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+}
+
+.number_btn{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    color: black;
+}
+.number_btn:hover{
+    background-color:#E0F0FC;
+    cursor: pointer;
+    color: green;  
+}
+.plus_btn{
+    background-color:#E0F0FC;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    color: black;
+}
+.plus_btn:hover{
+    background-color:darkblue;
+    cursor: pointer;
+    color:cyan
+}
+.equals_btn{
+    background-color:#E0F0FC;;
+    padding: 40px;
+    border-radius: 10px;
+    border: none;
+    color: black;
+}
+.equals_btn:hover{
+    background-color:darkblue;
+    cursor: pointer;
+    color:cyan
+}
+.minus_btn{
+    background-color: #E0F0FC;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    color: black;
+}
+.minus_btn:hover{
+    background-color:darkblue;
+    cursor: pointer;
+    color:cyan
+}
+.percent_btn{
+    background-color: #E0F0FC;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    color: black;
+    cursor: pointer;
+}
+.percent_btn:hover{
+    background-color:darkblue;
+    cursor: pointer;
+    color:cyan
+}
+.left_paren_btn{
+    background-color:#E0F0FC;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    color: black;
+    cursor: pointer;
+}
+.left_paren_btn:hover{
+    background-color:darkblue;
+    cursor: pointer;
+    color:cyan
+}
+.right_paren_btn{
+    background-color: #E0F0FC;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    color: black;
+    cursor: pointer;
+}
+.right_paren_btn:hover{
+    background-color:darkblue;
+    cursor: pointer;
+    color:cyan
+}
+.deg_btn{
+    background-color: #E0F0FC;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    color: black;
+    cursor: pointer;
+}
